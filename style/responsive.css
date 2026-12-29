@@ -38,8 +38,24 @@
 
     /* style for popular collection section */
 
-    .cards{
+    .cards {
         grid-template-columns: repeat(1, 1fr);
+    }
+
+    /* style for feature product section */
+
+    .feature-product {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .feature-content h2 {
+        font-size: 32px;
+    }
+
+    .feature-content button {
+        margin: 0 auto;
     }
 }
 
@@ -74,7 +90,23 @@
 
     /* style for popular collection section */
 
-    .cards{
+    .cards {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    /* style for feature product section */
+
+    .feature-product {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    .feature-content p{
+        margin: 16px auto;
+    }
+
+    .feature-content button {
+        margin: 0 auto;
+    }
+
 }
