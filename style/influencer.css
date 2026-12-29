@@ -27,3 +27,38 @@
 .mobile-menu .fa-bars-staggered{
     font-size: 24px;
 }
+
+/* style for hero section */
+
+.hero{
+    padding-top: 80px;
+    padding-bottom: 100px;
+}
+
+.hero-content h1{
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--clr-primary);
+}
+.hero-content p{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--clr-primary);
+    margin: 16px 0;
+    max-width: 505px;
+}
+.hero-content button{
+    gap: 8px;
+    border-radius: 1000px;
+}
+
+.hero-banner{
+    background-image: url("../images/Circle\ design.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center center;
+}
+.hero-banner img{
+    padding: 25px;
+}
