@@ -3,27 +3,37 @@
 @media screen and (max-width: 576px) {
 
     /* style for navbar */
-    .navbar{
+    .navbar {
         padding-top: 20px;
     }
+
     .navitems {
         display: none;
     }
-    .mobile-menu{
+
+    .mobile-menu {
         display: block;
     }
 
     /* style for hero section */
-    .hero{
+    .hero {
         flex-direction: column;
         gap: 60px;
         text-align: center;
     }
-    .hero-content h1{
+
+    .hero-content h1 {
         font-size: 32px;
     }
-    .hero-content button{
+
+    .hero-content button {
         margin: 0 auto;
+    }
+
+    /* style for brand section */
+
+    .brand {
+        justify-content: center;
     }
 }
 
@@ -31,20 +41,28 @@
 @media screen and (min-width:576px) and (max-width: 992px) {
 
     /* style for navbar */
-    .navbar{
+    .navbar {
         padding-top: 40px;
     }
 
     /* style for hero section */
-    .hero{
+    .hero {
         flex-direction: column;
         gap: 60px;
         text-align: center;
     }
-    .hero-content h1{
+
+    .hero-content h1 {
         font-size: 45px;
     }
-    .hero-content button{
+
+    .hero-content button {
         margin: 0 auto;
+    }
+
+    /* style for brand section */
+
+    .brand {
+        justify-content: center;
     }
 }
