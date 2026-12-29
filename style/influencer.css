@@ -1,0 +1,29 @@
+/* style for navbar */
+
+.navbar{
+    padding-top: 60px;
+}
+.logo h2{
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--clr-primary);
+}
+.navitems{
+   gap: 34px;
+}
+.navitems a{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--clr-primary);
+}
+.navitems .fa-magnifying-glass{
+    font-size: 24px;
+    color: var(--clr-primary);
+}
+.navitems img{
+    width: 36px;
+    color: var(--clr-primary);
+}
+.mobile-menu .fa-bars-staggered{
+    font-size: 24px;
+}

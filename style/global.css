@@ -7,6 +7,12 @@ body {
     font-style: normal;
 }
 
+/* colors */
+
+:root{
+    --clr-primary: #3A3A3A;
+}
+
 /* Global Css */
 
 * {
@@ -15,8 +21,33 @@ body {
     box-sizing: border-box;
 }
 
-.container{
+.container {
     max-width: 1200px;
     margin: 0 auto;
+    padding: 0 12px;
+}
+.hide{
+    display: none;
 }
 
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+
+/* Flex properties */
+
+.flex {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
