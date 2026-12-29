@@ -91,3 +91,79 @@
 .brand img {
     width: 90px;
 }
+
+/* style for popular collection */
+
+.popular-collection {
+    padding: 100px 12px;
+}
+
+.popular-collection h2 {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 2.5;
+    color: var(--clr-primary);
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    padding: 15px;
+    background-color: var(--clr-white);
+    box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card img {
+    border-radius: 5px;
+}
+
+.card h3 {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.43;
+    color: var(--clr-primary);
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+.card h4 {
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--clr-primary);
+}
+
+.rating-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.stars {
+    color: #f39c12;
+    font-size: 8px;
+    display: flex;
+    gap: 2px;
+}
+
+.rating-score {
+    color: var(--clr-card-text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card p{
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--clr-card-text);
+    max-width: 200px;
+    margin-top: 8px;
+}
