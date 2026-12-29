@@ -198,3 +198,51 @@
 .feature-content button {
     gap: 8px;
 }
+
+/* style for footer */
+
+footer {
+    background-color: #0A0826;
+    padding: 50px 12px;
+}
+
+footer h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--clr-white);
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: var(--clr-white);
+    text-align: center;
+    margin: 4px 0;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+    margin-top: 17px;
+    justify-content: center;
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    background-color: #232136;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.icon-circle:hover {
+  background-color: #3a3756;
+  transform: translateY(-3px);
+}
